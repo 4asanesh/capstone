@@ -1,0 +1,73 @@
+.tp-container {
+    width: 100%;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tp-center {
+    text-align: center;
+    margin-top: 16vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tp-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.tp-box {
+    text-align: left;
+}
+
+.tp-heading {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.tp-option {
+    display: block;
+    margin: 6px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.tp-divider {
+    margin: 14px 0;
+    border: none;
+    border-top: 1px solid #000;
+    width: 180px;
+}
+
+.tp-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+.tp-back {
+    padding: 8px 22px;
+    background: white;
+    border: 1px solid #000;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tp-continue {
+    padding: 8px 22px;
+    background: #d9d9d9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+    .tp-continue:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }

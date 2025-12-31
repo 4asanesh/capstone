@@ -1,0 +1,173 @@
+.ep-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #efefef;
+    padding: 28px 0 40px;
+}
+
+.ep-card {
+    width: min(760px, 92%);
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ep-header {
+    font-size: 16px;
+    font-weight: 800;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.ep-avatarRow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.ep-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #dcdcdc;
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    overflow: hidden;
+}
+
+.ep-avatarImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ep-avatarInner {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 3px solid #8a8a8a;
+    position: relative;
+}
+
+    .ep-avatarInner::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 62%;
+        transform: translateX(-50%);
+        width: 46px;
+        height: 30px;
+        border: 3px solid #8a8a8a;
+        border-top: none;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+.ep-picBtn {
+    padding: 9px 14px;
+    background: #d9d9d9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ep-hiddenFile {
+    display: none;
+}
+
+/* Inputs rows like your design */
+.ep-field {
+    padding: 10px 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.ep-label {
+    display: block;
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.ep-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    padding: 8px 0;
+}
+
+.ep-block {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.ep-blockTitle {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.ep-textarea {
+    width: 100%;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    background: #fff;
+    padding: 10px;
+    font-size: 13px;
+    outline: none;
+    resize: vertical;
+}
+
+.ep-select {
+    width: 200px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d1d1;
+    background: #f5f5f5;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.ep-subTitle {
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.ep-radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.ep-submitRow {
+    width: min(760px, 92%);
+    margin: 10px auto 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.ep-submit {
+    padding: 10px 18px;
+    background: #d9d9d9;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+    .ep-submit:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }

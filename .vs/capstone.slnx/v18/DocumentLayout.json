@@ -1,0 +1,654 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Header.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Footer.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\components\\Footer.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\Messages\\Messages.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\Messages\\Messages.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App1.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App1.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\App.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\EditProfile\\EditProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\EditProfile\\EditProfile.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\ClientProfile\\ClientProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\ClientProfile\\ClientProfile.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\SignUp\\SignUp.tsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\RoleSelection\\RoleSelection.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\SignUp\\SignUp.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachProfile\\CoachProfile.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachProfile\\CoachProfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachesMatch\\CoachesMatch.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\LocationAvailability\\LocationAvailability.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\SportSelection\\SportSelection.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\SportSelection\\SportSelection.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.jsx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\Welcome\\Onboarding.jsx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\RoleSelection\\RoleSelection.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\pages\\Client\\Welcome\\Onboarding.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\public\\index.html",
+              "RelativeDocumentMoniker": "public\\index.html",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\public\\index.html",
+              "RelativeToolTip": "public\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-31T17:00:08.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\package.json",
+              "RelativeDocumentMoniker": "package.json",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\package.json",
+              "RelativeToolTip": "package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T16:51:15.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\tsconfig.json",
+              "RelativeDocumentMoniker": "tsconfig.json",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\tsconfig.json",
+              "RelativeToolTip": "tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T16:51:06.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-31T16:51:03.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Header.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.jsx",
+              "RelativeDocumentMoniker": "src\\components\\Header.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.jsx",
+              "RelativeToolTip": "src\\components\\Header.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T14:07:30.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.tsx",
+              "RelativeDocumentMoniker": "src\\App.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.tsx",
+              "RelativeToolTip": "src\\App.tsx",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAcwL0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T15:00:18.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "package-lock.json",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\package-lock.json",
+              "RelativeDocumentMoniker": "package-lock.json",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\package-lock.json",
+              "RelativeToolTip": "package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T16:50:59.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Footer.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.css",
+              "RelativeDocumentMoniker": "src\\components\\Footer.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.css",
+              "RelativeToolTip": "src\\components\\Footer.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T15:32:51.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Footer.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.tsx",
+              "RelativeDocumentMoniker": "src\\components\\Footer.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Footer.tsx",
+              "RelativeToolTip": "src\\components\\Footer.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T15:32:30.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Messages.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\Messages\\Messages.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.css",
+              "RelativeToolTip": "src\\pages\\Client\\Messages\\Messages.css",
+              "ViewState": "AgIAANQAAAAAAAAAAADwv/UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T15:26:59.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Messages.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\Messages\\Messages.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Messages\\Messages.tsx",
+              "RelativeToolTip": "src\\pages\\Client\\Messages\\Messages.tsx",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T15:26:53.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App1.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App1.tsx",
+              "RelativeDocumentMoniker": "src\\App1.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App1.tsx",
+              "RelativeToolTip": "src\\App1.tsx",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAGIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-30T00:43:37.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Header.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.css",
+              "RelativeDocumentMoniker": "src\\components\\Header.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\components\\Header.css",
+              "RelativeToolTip": "src\\components\\Header.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T14:07:42.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditProfile.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\EditProfile\\EditProfile.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.css",
+              "RelativeToolTip": "src\\pages\\Client\\EditProfile\\EditProfile.css",
+              "ViewState": "AgIAAIwAAAAAAAAAAADwv60AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T14:53:09.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EditProfile.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\EditProfile\\EditProfile.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\EditProfile\\EditProfile.tsx",
+              "RelativeToolTip": "src\\pages\\Client\\EditProfile\\EditProfile.tsx",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAYwMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T14:53:03.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClientProfile.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\ClientProfile\\ClientProfile.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.css",
+              "RelativeToolTip": "src\\pages\\Client\\ClientProfile\\ClientProfile.css",
+              "ViewState": "AgIAAEkAAAAAAAAAAADwv2oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T14:48:16.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClientProfile.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\ClientProfile\\ClientProfile.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\ClientProfile\\ClientProfile.tsx",
+              "RelativeToolTip": "src\\pages\\Client\\ClientProfile\\ClientProfile.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T14:48:05.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SignUp.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.tsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\SignUp\\SignUp.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.tsx",
+              "RelativeToolTip": "src\\pages\\Client\\SignUp\\SignUp.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-31T14:27:47.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SignUp.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\SignUp\\SignUp.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SignUp\\SignUp.css",
+              "RelativeToolTip": "src\\pages\\Client\\SignUp\\SignUp.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T14:27:55.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.css",
+              "RelativeDocumentMoniker": "src\\App.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\App.css",
+              "RelativeToolTip": "src\\App.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T01:00:16.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CoachProfile.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachProfile\\CoachProfile.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\CoachProfile\\CoachProfile.jsx",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:54:47.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\index.css",
+              "RelativeDocumentMoniker": "src\\index.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\index.css",
+              "RelativeToolTip": "src\\index.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T01:00:43.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CoachProfile.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachProfile\\CoachProfile.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachProfile\\CoachProfile.css",
+              "RelativeToolTip": "src\\pages\\Client\\CoachProfile\\CoachProfile.css",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv2sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:54:54.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RoleSelection.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\RoleSelection\\RoleSelection.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\RoleSelection\\RoleSelection.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:12:14.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CoachesMatch.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\CoachesMatch\\CoachesMatch.jsx",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:50:06.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CoachesMatch.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachesMatch\\CoachesMatch.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachesMatch\\CoachesMatch.css",
+              "RelativeToolTip": "src\\pages\\Client\\CoachesMatch\\CoachesMatch.css",
+              "ViewState": "AgIAAF8AAAAAAAAAAADwv4AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:50:14.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CoachPriorityPreference.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css",
+              "RelativeToolTip": "src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:46:10.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CoachPriorityPreference.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\CoachPriorityPreference\\CoachPriorityPreference.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:46:02.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LocationAvailability.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\LocationAvailability\\LocationAvailability.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.css",
+              "RelativeToolTip": "src\\pages\\Client\\LocationAvailability\\LocationAvailability.css",
+              "ViewState": "AgIAAEQAAAAAAAAAAADwv2UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:39:32.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LocationAvailability.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\LocationAvailability\\LocationAvailability.jsx",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAYwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:39:24.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TrainingPreferences.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css",
+              "RelativeToolTip": "src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.css",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv0kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:30:24.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TrainingPreferences.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\TrainingPreferences\\TrainingPreferences.jsx",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:30:13.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SportSelection.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\SportSelection\\SportSelection.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.css",
+              "RelativeToolTip": "src\\pages\\Client\\SportSelection\\SportSelection.css",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvzgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:24:33.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SportSelection.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\SportSelection\\SportSelection.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\SportSelection\\SportSelection.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\SportSelection\\SportSelection.jsx",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-31T13:23:37.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RoleSelection.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\RoleSelection\\RoleSelection.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\RoleSelection\\RoleSelection.css",
+              "RelativeToolTip": "src\\pages\\Client\\RoleSelection\\RoleSelection.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-31T13:12:46.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "main.tsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\main.tsx",
+              "RelativeDocumentMoniker": "src\\main.tsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\main.tsx",
+              "RelativeToolTip": "src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-30T01:00:38.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Onboarding.css",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.css",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\Welcome\\Onboarding.css",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.css",
+              "RelativeToolTip": "src\\pages\\Client\\Welcome\\Onboarding.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-30T00:43:13.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Onboarding.jsx",
+              "DocumentMoniker": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.jsx",
+              "RelativeDocumentMoniker": "src\\pages\\Client\\Welcome\\Onboarding.jsx",
+              "ToolTip": "C:\\Users\\sakha\\source\\repos\\React\\capstone\\src\\pages\\Client\\Welcome\\Onboarding.jsx",
+              "RelativeToolTip": "src\\pages\\Client\\Welcome\\Onboarding.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-12-30T00:42:19.296Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

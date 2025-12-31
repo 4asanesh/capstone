@@ -1,0 +1,50 @@
+.ca-container {
+    width: 100%;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ca-content {
+    width: 320px;
+    text-align: center;
+}
+
+.ca-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.ca-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: none;
+    background: #f2f2f2;
+    font-size: 13px;
+}
+
+    .ca-input::placeholder {
+        color: #666;
+    }
+
+.ca-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #d9d9d9;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+    .ca-button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }

@@ -1,0 +1,38 @@
+.role-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+}
+
+.role-content {
+    text-align: center;
+}
+
+.role-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.role-btn {
+    width: 220px;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.primary {
+    background: #d9d9d9;
+}
+
+.secondary {
+    background: white;
+    border: 1px solid #000;
+}

@@ -1,0 +1,11 @@
+.app-footer {
+    width: 100%;
+    background: #e6e6e6;
+    border-top: 1px solid #cfcfcf;
+}
+
+.footer-inner {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    height: 64px; /* match header height */
+}
